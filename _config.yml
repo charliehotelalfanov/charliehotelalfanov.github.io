@@ -3,10 +3,10 @@
 #
 
 # Name of your site (displayed in the header)
-name: Your Name
+name: rama's blog
 
 # Short bio or description (displayed in the header)
-description: Web Developer from Somewhere
+description: yappers, word nerd, story weaver hihu
 
 # URL of your avatar or profile pic (you could use your GitHub profile pic)
 avatar: https://raw.githubusercontent.com/barryclark/jekyll-now/master/images/jekyll-logo.png
@@ -18,12 +18,12 @@ avatar: https://raw.githubusercontent.com/barryclark/jekyll-now/master/images/je
 # Includes an icon in the footer for each username you enter
 footer-links:
   dribbble:
-  email:
+  email: chantikasucir@gmail.com
   facebook:
   flickr:
   github: barryclark/jekyll-now
-  instagram:
-  linkedin:
+  instagram: chantikascirmdhnty
+  linkedin: https://www.linkedin.com/in/chantika-suci-ramadhanty-338b69446?utm_source=share_via&utm_content=profile&utm_medium=member_ios
   pinterest:
   rss: # just type anything here for a working RSS icon
   twitter: jekyllrb
