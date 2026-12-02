@@ -1,51 +1,44 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>{% if page.title %}{{ page.title }} – {% endif %}{{ site.name }} – {{ site.description }}</title>
-
-    {% include meta.html %}
-
-    <!--[if lt IE 9]>
-      <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-    <![endif]-->
-
+    <title>{% if page.title %}{{ page.title }} – {% endif %}{{ site.name }}</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Mengimpor Font Kaligrafi & Serif dari Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}/style.css" />
-    <link rel="alternate" type="application/rss+xml" title="{{ site.name }} - {{ site.description }}" href="{{ site.baseurl }}/feed.xml" />
-
-    <!-- Created with Jekyll Now - http://github.com/barryclark/jekyll-now -->
   </head>
 
   <body>
-    <div class="wrapper-masthead">
-      <div class="container">
-        <header class="masthead clearfix">
-          <a href="{{ site.baseurl }}/" class="site-avatar"><img src="{{ site.avatar }}" /></a>
+    <!-- Banner Atas Bunga Pink -->
+    <div class="top-banner"></div>
 
-          <div class="site-info">
-            <h1 class="site-name"><a href="{{ site.baseurl }}/">{{ site.name }}</a></h1>
-            <p class="site-description">{{ site.description }}</p>
-          </div>
+    <!-- Renda Atas + Judul Rama's Blog -->
+    <header class="site-header">
+      <div class="lace-divider"></div>
+      <div class="header-content">
+        <h1 class="site-title"><a href="{{ site.baseurl }}/">{{ site.name }}</a></h1>
+        
+        <nav class="site-nav">
+          <a href="{{ site.baseurl }}/about" class="nav-pill">about</a>
+          <a href="{{ site.baseurl }}/" class="nav-pill">blog</a>
+        </nav>
 
-          <nav>
-            <a href="{{ site.baseurl }}/">Blog</a>
-            <a href="{{ site.baseurl }}/about">About</a>
-          </nav>
-        </header>
+        <p class="site-description">{{ site.description }}</p>
       </div>
-    </div>
+    </header>
 
-    <div id="main" role="main" class="container">
+    <!-- Area Konten Utama -->
+    <main id="main" role="main" class="container">
       {{ content }}
-    </div>
+    </main>
 
-    <div class="wrapper-footer">
-      <div class="container">
-        <footer class="footer">
-          {% include svg-icons.html %}
-        </footer>
+    <!-- Footer Renda Bawah & Ikon Medsos -->
+    <footer class="site-footer">
+      <div class="social-links">
+        {% include svg-icons.html %}
       </div>
-    </div>
-
-    {% include analytics.html %}
+      <div class="lace-divider bottom-lace"></div>
+    </footer>
   </body>
 </html>

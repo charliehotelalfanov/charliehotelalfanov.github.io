@@ -1,6 +1,7 @@
 ---
 layout: post
 title: hello world! ini rama
+image: /images/cover1.jpg
 ---
 
 heyyoooo this is rama or as most of u know me as chantika.
