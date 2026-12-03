@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<article class="post">
+<article class="post" {% if page.bg_color %}style="background-color: {{ page.bg_color }}; color: {{ page.text_color | default: '#2b2623' }}; padding: 28px 24px; border-radius: 12px;"{% endif %}>
   <h1>{{ page.title }}</h1>
 
   <div class="entry">
