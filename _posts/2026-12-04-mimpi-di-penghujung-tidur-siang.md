@@ -4,6 +4,7 @@ title: mimpi di penghujung tidur siang
 image: /images/cover4.jpg  
 theme: old-paper
 ---
+<img src="/images/cover4.jpg" alt="keterangan gambar" style="width:100%;max-width:660px;border-radius:10px;display:block;margin:16px 0;">
 "kok kamu bisa sih masuk teknik elektro?"  
 itu kata dosen yang mengajar mata kuliah mengulang di Jumat pagi saat aku tidak bisa memecahkan sebuah soal yang ia berikan.  
 sesungguhnya aku juga terheran-heran betapa bodohnya diriku tapi bisa ada di sini.  
