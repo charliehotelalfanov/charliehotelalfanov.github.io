@@ -16,9 +16,12 @@ entah berapa kali kata sudahi saja keluar dari mulut dan menyerah menjadi piliha
 
 tapi  
 
-siang itu, di penghujung tidur paling nyaman yang dimiliki seorang mahasiswa sebab malam bukan lagi jadi tempat untuk pulang, aku ditawari oleh keinginan yang selama ini hanya bergelantungan di ujung bibirku  
+siang itu, di penghujung tidur paling nyaman yang dimiliki seorang mahasiswa sebab malam bukan lagi jadi tempat untuk pulang, aku ditawari oleh keinginan yang selama ini hanya bergelantungan di ujung bibirku.  
 
-tawaran untuk menjajaki jalan-jalan lain yang selama ini hanya andai-andai belaka.  lalu apa?  
+tawaran untuk menjajaki jalan-jalan lain yang selama ini hanya andai-andai belaka.  
+
+lalu apa?  
+  
 lalu kutemui diriku yang lain, yang berbeda, yang bukan diriku.  
 yang barangkali tidak bodoh tapi tak kutemui suka di sana hanya sesal yang menggerogoti.  
 
